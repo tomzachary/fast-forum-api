@@ -1,0 +1,6 @@
+@FastForumApi_HostAddress = http://localhost:5143
+
+GET {{FastForumApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
